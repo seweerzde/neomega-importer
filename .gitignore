@@ -174,3 +174,12 @@
 *.lz
 *.lzma
 *.iso
+
+# 建筑导入器
+/neomega-importer
+/neomega-importer.exe
+/config.conf
+schematics/*.schematic
+schematics/*.litematic
+schematics/*.mcstructure
+schematics/*.nbt

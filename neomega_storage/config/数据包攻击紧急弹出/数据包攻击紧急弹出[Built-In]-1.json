@@ -1,0 +1,22 @@
+{
+	"名称": "数据包攻击紧急弹出",
+	"描述": "当机器人疑似遭到数据包攻击时紧急弹出游戏玩家以避免后续攻击",
+	"是否禁用": true,
+	"版本": "0.0.1",
+	"来源": "Built-In",
+	"配置": {
+		"弹出时提示": "[player], 疑似遭受发包攻击，紧急弹出",
+		"无响应极限时间": 3,
+		"是否弹出OP": true,
+		"是否紧急停服": false,
+		"游戏内提示": "§c§l机器人疑似遭到发包攻击，紧急弹出",
+		"紧急执行的wo指令": [
+			"gamerule domobspawning false",
+			"difficulty peaceful",
+			"/kill @e[type=item]",
+			"/kill @e[family=monster]",
+			"/kill @e[type=item]",
+			"#gamerule commandblocksenabled false"
+		]
+	}
+}

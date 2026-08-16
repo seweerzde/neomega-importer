@@ -1,0 +1,14 @@
+{
+	"名称": "活力API.lua",
+	"配置": {
+		"API密钥": "",
+		"OpenAPI地址": "https://nv1.nethard.pro/api/open-api",
+		"启动时立即刷新": true,
+		"启用自动保活": true,
+		"自动刷新间隔(分钟)": 25,
+		"调用方": "helperbot"
+	},
+	"描述": "活力API保活插件 - 自动刷新G79 Token防止掉线",
+	"是否禁用": true,
+	"来源": "LuaLoader"
+}

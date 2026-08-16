@@ -1,0 +1,19 @@
+{
+	"名称": "OP相关小功能.lua",
+	"配置": {
+		"默认设置指令组": [
+			"gamerule keepInventory true",
+			"gamerule commandblocksenabled true",
+			"gamerule mobgriefing false",
+			"gamerule commandblockoutput false",
+			"gamerule dofiredtick false",
+			"gamerule doimmediaterespawn true",
+			"gamerule randomtickspeed true",
+			"gamerule showcoordinates true",
+			"gamerule tntexplodes false"
+		]
+	},
+	"描述": "一些OP相关的小功能，权限在菜单中设置",
+	"是否禁用": false,
+	"来源": "LuaLoader"
+}

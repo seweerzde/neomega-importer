@@ -1,0 +1,92 @@
+{
+	"名称": "自动矿区.lua",
+	"配置": {
+		"Version": "0.0.1",
+		"基础填充物": [
+			[
+				"glass 0",
+				54
+			],
+			[
+				"stone 0",
+				-64
+			]
+		],
+		"手动刷新触发词": [
+			"刷新矿区",
+			"renew_mining_area"
+		],
+		"矿物概率": [
+			[
+				"setblock %s %s %s amethyst_cluster 0",
+				0.005
+			],
+			[
+				"setblock %s %s %s calcite 0",
+				0.005
+			],
+			[
+				"setblock %s %s %s ice 0",
+				0.01
+			],
+			[
+				"setblock %s %s %s copper_ore 0",
+				0.005
+			],
+			[
+				"setblock %s %s %s diamond_ore 0",
+				0.0005
+			],
+			[
+				"setblock %s %s %s emerald_ore 0",
+				0.0005
+			],
+			[
+				"setblock %s %s %s gold_ore 0",
+				0.0025
+			],
+			[
+				"setblock %s %s %s lapis_ore 0",
+				0.01
+			],
+			[
+				"setblock %s %s %s redstone_ore 0",
+				0.01
+			],
+			[
+				"setblock %s %s %s sea_lantern 0",
+				0.0025
+			],
+			[
+				"setblock %s %s %s glowstone 0",
+				0.01
+			],
+			[
+				"setblock %s %s %s quartz_ore 0",
+				0.01
+			],
+			[
+				"setblock %s %s %s coal_ore 0",
+				0.025
+			],
+			[
+				"setblock %s %s %s iron_ore 0",
+				0.025
+			]
+		],
+		"终点坐标": [
+			-19391,
+			-63,
+			-29291
+		],
+		"自动刷新时间": 3600,
+		"起点坐标": [
+			-19376,
+			57,
+			-29276
+		]
+	},
+	"描述": "在指定位置自动或者手动生成矿区",
+	"是否禁用": true,
+	"来源": "LuaLoader"
+}

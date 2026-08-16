@@ -1,0 +1,37 @@
+{
+	"名称": "排行榜查询.lua",
+	"配置": {
+		"功能提示": "显示时长榜和你的排名",
+		"渲染选项": {
+			"开头": "\n§l§b时之轨迹§r§b〣菜单 §l纯净生存§r§6游戏时长榜§8\n§r",
+			"普通渲染样式": "    \"No.[i]◈[player] §8〣 [score]",
+			"最大显示的人数": 25,
+			"特定排名渲染样式": {
+				"1": "    \"§e§lＮＯ.１◈[player]§r §8〣 [score]",
+				"10": "    \"No.[i]◈[player] §8〣 [score]",
+				"11": "    \"No.[i]◈[player] §8〣 [score]",
+				"12": "    \"No.[i]◈[player] §8〣 [score]",
+				"13": "    \"No.[i]◈[player] §8〣 [score]",
+				"14": "    \"No.[i]◈[player] §8〣 [score]",
+				"15": "    \"No.[i]◈[player] §8〣 [score]",
+				"2": "    \"§3ＮＯ.２◈[player] §8〣 [score]",
+				"3": "    \"§l§3No.3◈[player]§r §8〣 [score]",
+				"4": "    \"No.[i]◈[player] §8〣 [score]",
+				"5": "    \"No.[i]◈[player] §8〣 [score]",
+				"6": "    \"No.[i]◈[player] §8〣 [score]",
+				"7": "    \"No.[i]◈[player] §8〣 [score]",
+				"8": "    \"No.[i]◈[player] §8〣 [score]",
+				"9": "    \"No.[i]◈[player] §8〣 [score]"
+			},
+			"自己的分数": "\n - 我的时长 [score]\n"
+		},
+		"触发词": [
+			"时长榜"
+		],
+		"计分板名": "time",
+		"降序排列": true
+	},
+	"描述": "允许查询或者导出计分板",
+	"是否禁用": false,
+	"来源": "LuaLoader"
+}

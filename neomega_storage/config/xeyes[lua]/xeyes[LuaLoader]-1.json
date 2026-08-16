@@ -1,0 +1,9 @@
+{
+	"名称": "xeyes.lua",
+	"配置": {
+		"Version": "0.0.1"
+	},
+	"描述": "xeyes",
+	"是否禁用": true,
+	"来源": "LuaLoader"
+}

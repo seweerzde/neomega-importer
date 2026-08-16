@@ -1,0 +1,7 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "description": "示例插件",
+  "main": "go",
+  "enabled": true
+}
